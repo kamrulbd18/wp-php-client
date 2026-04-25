@@ -1,4 +1,4 @@
-# WP PHP Client (Headless WordPress)
+# WP Rest API PHP Client (Headless WordPress)
 
 ## Features
 - JWT Authentication
